@@ -1,9 +1,13 @@
-const prompt = require(`prompt-sync`)();
+const prompt = require("prompt-sync")();
 
-function isPalindrome(str){
- str = str.toLowerCase(); // case-insensitive
-    const reversedStr = str.split(``).reverse().join(``); // split, reverse and join "FORMULA" 
-    return reversedStr === str;
+function areReverseStrings(str1, str2) {
+//   str1 = str1.toLowerCase();
+//   str2 = str2.toLowerCase();
+  const reversedStr1 = str1.split("").reverse().join("");
+  return reversedStr1 === str2;
 }
-const input = prompt("Enter a String ");
- console.log(isPalindrome(input));
+
+const input1 = prompt("Enter first string: ");
+const input2 = prompt("Enter second string: ");
+
+console.log(areReverseStrings(input1, input2));

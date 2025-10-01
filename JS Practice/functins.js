@@ -6,4 +6,3 @@ function thisfunc(){
 thisfunc();
 
 // NAMELESS FUNCTION
-
