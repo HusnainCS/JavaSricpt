@@ -4,3 +4,6 @@ const person = {
     languages: ["Urdu","Hindko"],
     address: [city]
 }
+
+
+// Object literal 
